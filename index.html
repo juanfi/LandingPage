@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Project Intake</title>
+    <meta
+      name="description"
+      content="A simple landing page where visitors can share project details and send them by email."
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Project intake</p>
+          <h1 id="page-title">Tell me what you need and I will get back to you.</h1>
+          <p class="intro">
+            Share a few details below so I can understand your goals, priorities, and the best way to help.
+          </p>
+        </div>
+      </section>
+
+      <section class="form-section" aria-labelledby="form-title">
+        <div class="section-copy">
+          <p class="eyebrow">Quick form</p>
+          <h2 id="form-title">Send your request</h2>
+          <p>
+            Choose the options that apply, add any extra context, and I will review everything before replying.
+          </p>
+        </div>
+
+        <!-- Replace your-email@example.com with the email address that should receive submissions. -->
+        <form
+          class="intake-form"
+          action="https://formsubmit.co/juanfi@gmail.com"
+          method="POST"
+        >
+          <input type="hidden" name="_subject" value="New landing page form submission">
+          <input type="hidden" name="_template" value="table">
+          <input type="text" name="_honey" class="hidden-field" tabindex="-1" autocomplete="off">
+
+          <div class="field-grid">
+            <label class="field">
+              <span>Name</span>
+              <input type="text" name="name" autocomplete="name" required>
+            </label>
+
+            <label class="field">
+              <span>Email</span>
+              <input type="email" name="email" autocomplete="email" required>
+            </label>
+          </div>
+
+          <fieldset class="field-group">
+            <legend>What are you interested in?</legend>
+            <div class="option-grid">
+              <label><input type="checkbox" name="interests[]" value="Website"> Website</label>
+              <label><input type="checkbox" name="interests[]" value="Branding"> Branding</label>
+              <label><input type="checkbox" name="interests[]" value="Automation"> Automation</label>
+              <label><input type="checkbox" name="interests[]" value="Consulting"> Consulting</label>
+            </div>
+          </fieldset>
+
+          <fieldset class="field-group">
+            <legend>Which priorities matter most?</legend>
+            <div class="option-grid">
+              <label><input type="checkbox" name="priorities[]" value="Speed"> Speed</label>
+              <label><input type="checkbox" name="priorities[]" value="Design quality"> Design quality</label>
+              <label><input type="checkbox" name="priorities[]" value="Budget"> Budget</label>
+              <label><input type="checkbox" name="priorities[]" value="Long-term support"> Long-term support</label>
+            </div>
+          </fieldset>
+
+          <fieldset class="field-group compact">
+            <legend>Do you already have materials ready?</legend>
+            <div class="radio-row">
+              <label><input type="radio" name="materials_ready" value="Yes" required> Yes</label>
+              <label><input type="radio" name="materials_ready" value="No"> No</label>
+            </div>
+          </fieldset>
+
+          <label class="field">
+            <span>Free comments</span>
+            <textarea
+              name="comments"
+              rows="6"
+              placeholder="Tell me anything useful: deadlines, goals, links, questions, or context."
+            ></textarea>
+          </label>
+
+          <button class="submit-button" type="submit">Send request</button>
+          <p class="form-note">
+            Your first FormSubmit message may ask you to confirm the receiving email address.
+          </p>
+        </form>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
